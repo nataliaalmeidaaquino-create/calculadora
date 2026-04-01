@@ -1,0 +1,44 @@
+input{
+    padding:10px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+input:focus{
+    border-color:blueviolet;
+    box-shadow: 0 0 8px rgba(215, 175, 237, 0.5);
+    outline: none;
+}
+
+.hidden{
+    display: none;
+}
+
+body{
+    background-color: rgb(233, 195, 255);
+}
+
+h2{
+    background-color: rgb(202, 145, 255);
+      text-align: center;
+      font-size: 30px;
+      font-family: 'Times New Roman', Times, serif;
+
+}
+
+#resultado {  
+    text-align: center;  
+    background-color: rgb(216, 164, 249);      
+    margin: 40px;
+    font-size: 17px;
+}
+
+button {
+    background-color: #cf8fe6; 
+    color: rgb(72, 18, 90);             
+    border: none;             
+    border-radius: 8px;      
+    padding: 8px 20px;        
+    font-family: 'Times New Roman', Times, serif;
+    font-family: 30px;
+}
